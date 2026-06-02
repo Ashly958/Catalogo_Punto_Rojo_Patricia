@@ -1,0 +1,39 @@
+/* ─── FOOTER ─── */
+footer {
+  background: var(--gris);
+  color: rgba(255,255,255,0.55);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+.footer-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  color: var(--blanco);
+  letter-spacing: 0.08em;
+  margin-bottom: 0.3rem;
+}
+.footer-sub {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--rojo);
+  margin-bottom: 1.5rem;
+}
+.footer-info {
+  font-size: 0.82rem;
+  line-height: 1.9;
+  max-width: 400px;
+  margin: 0 auto 1.5rem;
+}
+.footer-info a {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+}
+.footer-info a:hover { color: var(--blanco); }
+.footer-copy {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.25);
+  margin-top: 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 1.5rem;
+}

@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Punto Rojo Patricia — Catálogo de Bebidas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;1,9..40,300&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero">
+    <div class="bubbles">
+      <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+      <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+      <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+      <div class="bubble"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-badge">Cúcuta, Norte de Santander · Repisador Autorizado</div>
+
+      <h1 class="hero-title">
+        Punto<br><span>Rojo</span><br>Patricia
+      </h1>
+
+      <p class="hero-subtitle">Tu surtidor de confianza, directo a tu tienda</p>
+
+      <div class="hero-divider"></div>
+
+      <p class="hero-desc">
+        Llevamos tus bebidas favoritas <strong>hasta la puerta de tu negocio</strong>, 
+        sin costo de domicilio y al <strong>precio oficial de camión</strong>. 
+        Somos repisadores autorizados de las marcas líderes del mercado.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+        <a href="https://wa.me/573124281622" target="_blank" class="btn-secondary">Pedir Ahora</a>
+      </div>
+
+      <br>
+      <br>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Descubrir</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══ TRUST BAR ═══ -->
+  <div class="trust-bar">
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M5 12h14M12 5l7 7-7 7"/>
+      </svg>
+      Domicilio sin costo
+    </div>
+    <span class="trust-sep">·</span>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+      </svg>
+      Entrega el mismo día
+    </div>
+    <span class="trust-sep">·</span>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+      </svg>
+      Precio de camión oficial
+    </div>
+    <span class="trust-sep">·</span>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 3h18v4H3z M3 10h18v4H3z M3 17h18v4H3z"/>
+      </svg>
+      +59 referencias
+    </div>
+  </div>
+
+  <!-- ═══ CATÁLOGO ═══ -->
+  <section class="catalog-section" id="catalogo">
+    <div class="section-header">
+      <p class="section-label">Nuestro Catálogo</p>
+      <h2 class="section-title">Productos Disponibles</h2>
+      <p class="section-desc">Todo lo que necesitas para surtir tu tienda. Filtra por marca o busca tu producto.</p>
+    </div>
+
+    <!-- Búsqueda -->
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+      </svg>
+      <input type="text" class="search-input" id="searchInput" placeholder="Buscar producto…" />
+    </div>
+
+    <!-- Filtros -->
+    <div class="filters" id="filterBtns">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="cocacola">Coca-Cola</button>
+      <button class="filter-btn" data-filter="postobon">Postobón</button>
+      <button class="filter-btn" data-filter="hit">Hit</button>
+      <button class="filter-btn" data-filter="pool">Pool</button>
+      <button class="filter-btn" data-filter="valle">Del Valle</button>
+      <button class="filter-btn" data-filter="brisa">Brisa</button>
+      <button class="filter-btn" data-filter="cristal">Cristal</button>
+      <button class="filter-btn" data-filter="pony">Pony Malta</button>
+      <button class="filter-btn" data-filter="natumalta">Natumalta</button>
+      <button class="filter-btn" data-filter="otros">Otros</button>
+    </div>
+
+    <!-- Grid — Fotos en assets/images/nombre.webp (ver comentario en carpeta images) -->
+    <div class="products-grid" id="productsGrid">
+      <div class="product-card" data-brand="postobon" data-name="postobon 250 pet manzana  uva  naranja  colombiana  tutti frutti  limón">
+        <div class="product-img-wrap brand-postobon">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://unidrogas.vtexassets.com/arquivos/ids/430565/7702090042139.jpg?v=638919151552070000" alt="Gaseosa Postobón" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Postobón</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gaseosa Postobón</p>
+          <p class="product-detail">PET · 250 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Manzana · Uva · Naranja · Colombiana · Tutti Frutti · Limón</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="postobon" data-name="postobon 500 pet manzana  uva  naranja  colombiana  tutti frutti  limón  kola román">
+        <div class="product-img-wrap brand-postobon">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://product-images.farmatodo.com/m6NFx_tIA9y4OJLJVJdmUoBEvyUFnOacjYCh15IJPzIqciTpjz5oQvsorSDJ9Qs2e1DadFVNu_UTUHv9lq5GUnFH0qUjd7l5Kg" alt="Gaseosa Postobón" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Postobón</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gaseosa Postobón</p>
+          <p class="product-detail">PET · 500 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Manzana · Uva · Naranja · Colombiana · Tutti Frutti · Limón · Kola Román</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="otros" data-name="mr tea 500 limón  durazno  frutos rojos">
+        <div class="product-img-wrap brand-otros">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://olimpica.vtexassets.com/arquivos/ids/1441013/7702090039801.jpg?v=638526962997600000" alt="Mr. Tea" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍵</span>
+          </div>
+          <span class="brand-badge">Mr. Tea</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Mr. Tea</p>
+          <p class="product-detail">PET · 500 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Limón · Durazno · Frutos rojos</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="postobon" data-name="postobon 1.5 pet manzana  uva  naranja  colombiana  tutti frutti">
+        <div class="product-img-wrap brand-postobon">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/28927958/Manzana-15-Litros-836180_a.jpg?v=638859456573970000" alt="Gaseosa Postobón" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Postobón</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gaseosa Postobón</p>
+          <p class="product-detail">PET · 1.5 L</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Manzana · Uva · Naranja · Colombiana · Tutti Frutti</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="postobon" data-name="pepsi litro pet">
+        <div class="product-img-wrap brand-postobon">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://212global.com/wp-content/uploads/2024/07/62c57dd2fe969b330cfaff35_9a30799343bd6f2b5fe8918b3e06afe9-600x600.png" alt="Pepsi" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Postobón</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Pepsi</p>
+          <p class="product-detail">PET · 1 L · Solo Pepsi</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="postobon" data-name="postobon 2.5 pet manzana  uva  naranja  colombiana">
+        <div class="product-img-wrap brand-postobon">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://www.weshop.com.co/media/catalog/product/m/a/manzana_colombiana_pepsi_2.5_l.webp" alt="Gaseosa Postobón" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Postobón</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gaseosa Postobón</p>
+          <p class="product-detail">PET · 2.5 L</p>
+          <p class="product-pack">x8 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Manzana · Uva · Naranja · Colombiana</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="hit" data-name="hit 300  naranja  mango  mora  uva  lulo">
+        <div class="product-img-wrap brand-hit">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://www.weshop.com.co/media/catalog/product/h/i/hit_mango300ml_200px.webp" alt="Jugo Hit" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🧃</span>
+          </div>
+          <span class="brand-badge">Hit</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Jugo Hit</p>
+          <p class="product-detail">Botella · 300 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Naranja · Mango · Mora · Uva · Lulo</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="hit" data-name="hit 500 maracuyá  naranja  mango  mora  uva  guanábana">
+        <div class="product-img-wrap brand-hit">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://megatiendas.vtexassets.com/arquivos/ids/177102-800-450?v=638939035778400000&width=800&height=450&aspect=true" alt="Jugo Hit" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🧃</span>
+          </div>
+          <span class="brand-badge">Hit</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Jugo Hit</p>
+          <p class="product-detail">Botella · 500 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Maracuyá · Naranja · Mango · Mora · Uva · Guanábana</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="hit" data-name="hit 1.5 maracuyá  naranja  mango  mora  uva">
+        <div class="product-img-wrap brand-hit">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://www.weshop.com.co/media/catalog/product/h/i/hit_mango_1.5l.webp" alt="Jugo Hit" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🧃</span>
+          </div>
+          <span class="brand-badge">Hit</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Jugo Hit</p>
+          <p class="product-detail">Botella · 1.5 L</p>
+          <p class="product-pack">x6 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Maracuyá · Naranja · Mango · Mora · Uva</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="hit" data-name="hit caja 200 naranja  uva  multifrutas  mora  mango">
+        <div class="product-img-wrap brand-hit">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/27520266/Hit-Mango-Tetra-200-ml-770138_a.jpg?v=638829148782970000" alt="Jugo Hit" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🧃</span>
+          </div>
+          <span class="brand-badge">Hit</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Jugo Hit</p>
+          <p class="product-detail">Caja tetra · 200 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Naranja · Uva · Multifrutas · Mora · Mango</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="natumalta" data-name="natumalta mini">
+        <div class="product-img-wrap brand-natumalta">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://http2.mlstatic.com/D_Q_NP_861455-MLA99913262665_112025-O.webp" alt="Natumalta" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍺</span>
+          </div>
+          <span class="brand-badge">Natumalta</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Natumalta</p>
+          <p class="product-detail">Mini</p>
+          <p class="product-pack">x24 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="natumalta" data-name="natumalta 330">
+        <div class="product-img-wrap brand-natumalta">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://prodcdnmobisoft.oxxodomicilios.com/01JX0G8Y55ZWB628XKZQ3W3PC9.png" alt="Natumalta" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍺</span>
+          </div>
+          <span class="brand-badge">Natumalta</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Natumalta</p>
+          <p class="product-detail">Botella · 330 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="natumalta" data-name="natumalta litro">
+        <div class="product-img-wrap brand-natumalta">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://megatiendas.vtexassets.com/arquivos/ids/178761-800-450?v=638984729552700000&width=800&height=450&aspect=true" alt="Natumalta" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍺</span>
+          </div>
+          <span class="brand-badge">Natumalta</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Natumalta</p>
+          <p class="product-detail">Botella · 1 L</p>
+          <p class="product-pack">x6 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="otros" data-name="gatorade 500 limón  naranja  uva  frutos tropicales  azul">
+        <div class="product-img-wrap brand-otros">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://eurosuper.vtexassets.com/arquivos/ids/191925-800-800?v=638889837964930000&width=800&height=800&aspect=true" alt="Gatorade" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">⚡</span>
+          </div>
+          <span class="brand-badge">Gatorade</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gatorade</p>
+          <p class="product-detail">Botella · 500 ml</p>
+          <p class="product-pack">x6 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Limón · Naranja · Uva · Frutos tropicales · Azul</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cristal" data-name="agua cristal 300">
+        <div class="product-img-wrap brand-cristal">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://licoresmedellin.com/cdn/shop/files/agua-cristal-personal-300mlagua-cristal-personal-300mlcristallicores-medellin-2467011.jpg?v=1759122629&width=1214p" alt="Agua Cristal" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">💧</span>
+          </div>
+          <span class="brand-badge">Cristal</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Agua Cristal</p>
+          <p class="product-detail">Botella · 300 ml</p>
+          <p class="product-pack">x24 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cristal" data-name="agua cristal litro">
+        <div class="product-img-wrap brand-cristal">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://i5.walmartimages.com.mx/gr/images/product-images/img_large/00750103240108L2.jpg?odnHeight=612&odnWidth=612&odnBg=FFFFFF" alt="Agua Cristal" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">💧</span>
+          </div>
+          <span class="brand-badge">Cristal</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Agua Cristal</p>
+          <p class="product-detail">Botella · 1 L</p>
+          <p class="product-pack">x6 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cristal" data-name="agua cristal 600">
+        <div class="product-img-wrap brand-cristal">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/33520598/Agua-Normal-600-ml-973621_a.jpg?v=639154125804970000" alt="Agua Cristal" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">💧</span>
+          </div>
+          <span class="brand-badge">Cristal</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Agua Cristal</p>
+          <p class="product-detail">Botella · 600 ml</p>
+          <p class="product-pack">x300 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="otros" data-name="speed lata 310 original  zero">
+        <div class="product-img-wrap brand-otros">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://olimpica.vtexassets.com/arquivos/ids/1884703-300-300?v=638876845407730000&width=300&height=300&aspect=true" alt="Speed Max" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">⚡</span>
+          </div>
+          <span class="brand-badge">Speed Max</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Speed Max</p>
+          <p class="product-detail">Lata · 310 ml</p>
+          <p class="product-pack">x24 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original · Zero</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="pool" data-name="gaseosa pool 400 cola  naranja  limón  uva">
+        <div class="product-img-wrap brand-pool">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://us-east-1-prod-treinta-assets-bucket.s3.amazonaws.com/66fce8d8-9b5b-5199-81f5-c19c108188b8.jpeg" alt="Gaseosa Pool" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Pool</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gaseosa Pool</p>
+          <p class="product-detail">PET · 400 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Cola · Naranja · Limón · Uva</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="pool" data-name="agua pool 600">
+        <div class="product-img-wrap brand-pool">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://images.rappi.com/products/1714279089560_47dfd33d-ce6d-43ee-a066-5c72b91cbc78_425664075_1083447296444176_8610397863011473206_n.jpg" alt="Agua Pool" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">💧</span>
+          </div>
+          <span class="brand-badge">Pool</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Agua Pool</p>
+          <p class="product-detail">Botella · 600 ml</p>
+          <p class="product-pack">x20 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="pool" data-name="agua pool 600 gas">
+        <div class="product-img-wrap brand-pool">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://vaquitaexpress.com.co/media/catalog/product/cache/e89ece728e3939ca368b457071d3c0be/7/7/7709836686237.jpg" alt="Agua Pool Con Gas" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">💧</span>
+          </div>
+          <span class="brand-badge">Pool</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Agua Pool Con Gas</p>
+          <p class="product-detail">Botella · 600 ml</p>
+          <p class="product-pack">x20 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="otros" data-name="cifrut 250 durazno  manzana  naranja  uva">
+        <div class="product-img-wrap brand-otros">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/33526530/Cifrut-Naranja-250-Ml-BIG-COLA-250-ml-822497_a.jpg?v=639154289066430000" alt="Cifrut" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍊</span>
+          </div>
+          <span class="brand-badge">Cifrut</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Cifrut</p>
+          <p class="product-detail">Botella · 250 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Durazno · Manzana · Naranja · Uva</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="valle" data-name="nectar pulpy 500 naranja  mango  durazno  piña">
+        <div class="product-img-wrap brand-valle">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://prodcdnmobisoft.oxxodomicilios.com/01HNDYMQKVNJCCF89BJ33NR7MV.jpg" alt="Néctar Pulpy" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍊</span>
+          </div>
+          <span class="brand-badge">Del Valle</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Néctar Pulpy</p>
+          <p class="product-detail">Botella · 500 ml</p>
+          <p class="product-pack">x6 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Naranja · Mango · Durazno · Piña</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="otros" data-name="sportade 500 limón  naranja  uva">
+        <div class="product-img-wrap brand-otros">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://eurosuper.vtexassets.com/arquivos/ids/185685/7707244561375.png?v=638585701610970000" alt="Sportade" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">⚡</span>
+          </div>
+          <span class="brand-badge">Sportade</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Sportade</p>
+          <p class="product-detail">Botella · 500 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Limón · Naranja · Uva</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="pony" data-name="pony malta 200">
+        <div class="product-img-wrap brand-pony">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/33547745/Pony-Malta-Unidad-Mini-447319_a.jpg?v=639154819714070000" alt="Pony Malta" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍺</span>
+          </div>
+          <span class="brand-badge">Pony Malta</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Pony Malta</p>
+          <p class="product-detail">Botella · 200 ml</p>
+          <p class="product-pack">x24 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="pony" data-name="pony malta 330">
+        <div class="product-img-wrap brand-pony">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/33547755/Pony-Malta-Pet-330-ml-617569_a.jpg?v=639154819781900000" alt="Pony Malta" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍺</span>
+          </div>
+          <span class="brand-badge">Pony Malta</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Pony Malta</p>
+          <p class="product-detail">Botella · 330 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="pony" data-name="pony malta litro">
+        <div class="product-img-wrap brand-pony">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://olimpica.vtexassets.com/arquivos/ids/1885898/7702004013842.jpg?v=638877163102170000" alt="Pony Malta" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍺</span>
+          </div>
+          <span class="brand-badge">Pony Malta</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Pony Malta</p>
+          <p class="product-detail">Botella · 1 L</p>
+          <p class="product-pack">x6 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="pony" data-name="pony malta 1.5">
+        <div class="product-img-wrap brand-pony">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://olimpica.vtexassets.com/arquivos/ids/1474164/7702004013514.png?v=638594098644300000" alt="Pony Malta" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍺</span>
+          </div>
+          <span class="brand-badge">Pony Malta</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Pony Malta</p>
+          <p class="product-detail">Botella · 1.5 L</p>
+          <p class="product-pack">x6 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola litro pet original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://www.farmasterdroguerias.com/wp-content/uploads/2024/07/COCA-COLA-ORIGINAL-1-Litro.webp" alt="Coca-Cola" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola</p>
+          <p class="product-detail">PET · 1 L</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola 1.5 original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://megatiendas.vtexassets.com/arquivos/ids/167171/7702535024423.jpg?v=638434458122100000" alt="Coca-Cola" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola</p>
+          <p class="product-detail">PET · 1.5 L</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola 1.5 sin azucar">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://megatiendas.vtexassets.com/arquivos/ids/167175/7702535011799.jpg?v=638434474685170000" alt="Coca-Cola Sin Azúcar" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola Sin Azúcar</p>
+          <p class="product-detail">PET · 1.5 L</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola 400 original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://www.surtiplaza.co/assets/catalogoproductos/7702535011089.png" alt="Coca-Cola" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola</p>
+          <p class="product-detail">PET · 400 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola 400 sin azucar">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://olimpica.vtexassets.com/arquivos/ids/1899958-800-450?v=638894014714530000&width=800&height=450&aspect=true" alt="Coca-Cola Sin Azúcar" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola Sin Azúcar</p>
+          <p class="product-detail">PET · 400 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola 250 original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://makro.com.co/imagesProducts/medias/122947_1_272.webp" alt="Coca-Cola" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola</p>
+          <p class="product-detail">PET · 250 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola 250 sin azucar">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiasN8hrSI-kryG_qb_HHxVJwnF6Fu4TMWNA&s" alt="Coca-Cola Sin Azúcar" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola Sin Azúcar</p>
+          <p class="product-detail">PET · 250 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola 2.25 original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://coca-colaentucasa.com/media/catalog/product/6/-/6-ih_2.25l.jpg?optimize=low&fit=bounds&height=550&width=550&canvas=550:550" alt="Coca-Cola" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola</p>
+          <p class="product-detail">PET · 2.25 L</p>
+          <p class="product-pack">x8 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola 3 litros original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://media.falabella.com/tottusPE/10164192_1/w=1500,h=1500,fit=cover" alt="Coca-Cola" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola</p>
+          <p class="product-detail">PET · 3 L</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="valle" data-name="valle 400 naranja  mango  durazno  uva">
+        <div class="product-img-wrap brand-valle">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://olimpica.vtexassets.com/arquivos/ids/1097344-800-450?v=638197815164700000&width=800&height=450&aspect=true" alt="Del Valle" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍊</span>
+          </div>
+          <span class="brand-badge">Del Valle</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Del Valle</p>
+          <p class="product-detail">PET · 400 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Naranja · Mango · Durazno · Uva</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="valle" data-name="valle 1.5 naranja  mango  durazno">
+        <div class="product-img-wrap brand-valle">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/28929546/Bebida-Naranja-Citrus-DEL-VALLE-1500-ml-1559370_a.jpg?v=638859479403730000" alt="Del Valle" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍊</span>
+          </div>
+          <span class="brand-badge">Del Valle</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Del Valle</p>
+          <p class="product-detail">PET · 1.5 L</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Naranja · Mango · Durazno</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="brisa" data-name="agua brisa 600">
+        <div class="product-img-wrap brand-brisa">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/33520602/Agua-Brisa-600-ml-192147_a.jpg?v=639154126904800000" alt="Agua Brisa" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">💧</span>
+          </div>
+          <span class="brand-badge">Brisa</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Agua Brisa</p>
+          <p class="product-detail">Botella · 600 ml</p>
+          <p class="product-pack">x24 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="brisa" data-name="agua brisa 600 gas">
+        <div class="product-img-wrap brand-brisa">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://olimpica.vtexassets.com/arquivos/ids/1643013/7702535010341_0.jpg?v=638705785405000000" alt="Agua Brisa Con Gas" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">💧</span>
+          </div>
+          <span class="brand-badge">Brisa</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Agua Brisa Con Gas</p>
+          <p class="product-detail">Botella · 600 ml</p>
+          <p class="product-pack">x6 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="brisa" data-name="agua brisa litro">
+        <div class="product-img-wrap brand-brisa">
+          <div class="product-img-frame">
+            <img class="product-img" src=https://exitocol.vtexassets.com/arquivos/ids/28929721/Agua-Brisa-1-lt-284866_a.jpg?v=638859481927630000" alt="Agua Brisa" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">💧</span>
+          </div>
+          <span class="brand-badge">Brisa</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Agua Brisa</p>
+          <p class="product-detail">Botella · 1 L</p>
+          <p class="product-pack">x6 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="brisa" data-name="agua brisa manzana 280">
+        <div class="product-img-wrap brand-brisa">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://megatiendas.vtexassets.com/arquivos/ids/176923/77042651.jpg?v=638929689079400000" alt="Brisa Manzana" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍎</span>
+          </div>
+          <span class="brand-badge">Brisa</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Brisa Manzana</p>
+          <p class="product-detail">Botella · 280 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="brisa" data-name="agua brisa manzana 1.5">
+        <div class="product-img-wrap brand-brisa">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://mercadomadrid.com.co/11840-superlarge_default_2x/agua-brisa-manzana-pet15-litroxund.jpg" alt="Brisa Manzana" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍎</span>
+          </div>
+          <span class="brand-badge">Brisa</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Brisa Manzana</p>
+          <p class="product-detail">Botella · 1.5 L</p>
+          <p class="product-pack">x6 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="brisa" data-name="agua brisa manzana 600">
+        <div class="product-img-wrap brand-brisa">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/28931579/BEBIDA-SABORIZADA-MANZANA-BRISA-600-Mililitro-3003704_a.jpg?v=638859668141400000" alt="Brisa Manzana" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🍎</span>
+          </div>
+          <span class="brand-badge">Brisa</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Brisa Manzana</p>
+          <p class="product-detail">Botella · 600 ml</p>
+          <p class="product-pack">x6 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="quatro 400">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://olimpica.vtexassets.com/arquivos/ids/1884999-800-450?v=638876903068730000&width=800&height=450&aspect=true" alt="Quatro" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Quatro</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Quatro</p>
+          <p class="product-detail">PET · 400 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="quatro 1.5">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/28928003/Gaseosa-184661_a.jpg?v=638859456801800000" alt="Quatro" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Quatro</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Quatro</p>
+          <p class="product-detail">PET · 1.5 L</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="sprite 400">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://exitocol.vtexassets.com/arquivos/ids/33525195/GASEOSA-269911_b.jpg?v=639154265379730000" alt="Sprite" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">🥤</span>
+          </div>
+          <span class="brand-badge">Sprite</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Sprite</p>
+          <p class="product-detail">PET · 400 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola retornable 237 original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-aF_xvIXdwmNQeR-tO64HWFcFlbXVjTuXaQ&s" alt="Coca-Cola Retornable" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">♻️</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola Retornable</p>
+          <p class="product-detail">Vidrio · 237 ml</p>
+          <p class="product-pack">x24 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola retornable 350 original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://frioes.co/wp-content/uploads/2021/05/COCA-COLA-350-CC-X-30-UNIDADES-1.jpg" alt="Coca-Cola Retornable" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">♻️</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola Retornable</p>
+          <p class="product-detail">Vidrio · 350 ml</p>
+          <p class="product-pack">x30 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola retornable 1.125 original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://www.casa-segal.com/wp-content/uploads/2026/01/coca-1.25-retornable.png" alt="Coca-Cola Retornable" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">♻️</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola Retornable</p>
+          <p class="product-detail">Vidrio · 1.125 L</p>
+          <p class="product-pack">x6 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola retornable litro original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://www.entuhogar.coca-cola.com.co/media/catalog/product/c/o/coccol-orig-ret-vid-1l-ref-1pz_2.png?optimize=low&fit=bounds&height=550&width=550&canvas=550:550&format=jpeg" alt="Coca-Cola Retornable" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">♻️</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola Retornable</p>
+          <p class="product-detail">Vidrio · 1 L</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="cocacola" data-name="coca cola retornable 2 litros original">
+        <div class="product-img-wrap brand-cocacola">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGwV9ljbS7N9j1XF7DHt7REY_ckaaU6vZTZA&s" alt="Coca-Cola Retornable" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">♻️</span>
+          </div>
+          <span class="brand-badge">Coca-Cola</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Coca-Cola Retornable</p>
+          <p class="product-detail">Vidrio · 2 L</p>
+          <p class="product-pack">x9 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Original</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="postobon" data-name="postobon retornable 237 manzana  uva  colombiana  naranja">
+        <div class="product-img-wrap brand-postobon">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://restaurantevillachala.com/wp-content/uploads/2021/11/Gaseosas.jpg" alt="Gaseosa Postobón Retornable" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">♻️</span>
+          </div>
+          <span class="brand-badge">Postobón</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gaseosa Postobón Retornable</p>
+          <p class="product-detail">Vidrio · 237 ml</p>
+          <p class="product-pack">x24 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Manzana · Uva · Colombiana · Naranja</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="postobon" data-name="postobon retornable 250 manzana  uva  colombiana">
+        <div class="product-img-wrap brand-postobon">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://www.jiankangcota.com/wp-content/uploads/2023/10/postobon-1.jpg" alt="Gaseosa Postobón Retornable" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">♻️</span>
+          </div>
+          <span class="brand-badge">Postobón</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gaseosa Postobón Retornable</p>
+          <p class="product-detail">Vidrio · 250 ml</p>
+          <p class="product-pack">x24 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Manzana · Uva · Colombiana</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="postobon" data-name="postobon retornable 350 manzana  uva  colombiana  pepsi  naranja">
+        <div class="product-img-wrap brand-postobon">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://static.wixstatic.com/media/368840_4ff11ac3f2124ff8b44cd80b1c9ede7a.jpg/v1/fit/w_500,h_500,q_90/file.jpg" alt="Gaseosa Postobón Retornable" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">♻️</span>
+          </div>
+          <span class="brand-badge">Postobón</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gaseosa Postobón Retornable</p>
+          <p class="product-detail">Vidrio · 350 ml</p>
+          <p class="product-pack">x12 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Manzana · Uva · Colombiana · Pepsi · Naranja</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-brand="postobon" data-name="postobon retornable 1.125 manzana  uva  colombiana  pepsi">
+        <div class="product-img-wrap brand-postobon">
+          <div class="product-img-frame">
+            <img class="product-img" src="https://frioes.co/wp-content/uploads/2021/05/Litron.jpg" alt="Gaseosa Postobón Retornable" loading="lazy" decoding="async" />
+            <span class="product-img-fallback" aria-hidden="true">♻️</span>
+          </div>
+          <span class="brand-badge">Postobón</span>
+        </div>
+        <div class="product-body">
+          <p class="product-name">Gaseosa Postobón Retornable</p>
+          <p class="product-detail">Vidrio · 1.125 L</p>
+          <p class="product-pack">x6 unidades</p>
+          <p class="product-flavors-label">Sabores disponibles</p>
+          <p class="product-flavors">Manzana · Uva · Colombiana · Pepsi</p>
+          <div class="product-footer">
+            <div class="product-stock">
+              <div class="stock-dot stock-ok"></div>
+              <span class="stock-text-ok">Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="no-results" id="noResults">
+        <p style="font-size:2.5rem;margin-bottom:0.5rem">🔍</p>
+        <p style="font-weight:600;font-size:1.1rem;margin-bottom:0.3rem">Sin resultados</p>
+        <p>Intenta con otro término o marca.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <p class="footer-logo">Punto Rojo Patricia</p>
+    <p class="footer-sub">Repisador Autorizado · Cúcuta</p>
+    <div class="footer-info">
+      <p>📍 Calle 8 #10-81 Local 4, Urbanización San Martín</p>
+      <p>📞 <a href="tel:+573124281622">312 428 1622</a> &nbsp;·&nbsp; <a href="tel:+573188195468">318 819 5468</a></p>
+      <p>💬 <a href="https://wa.me/573124281622" target="_blank">Escribenos al WhatsApp</a></p>
+    </div>
+    <p class="footer-copy">© 2025 Punto Rojo Patricia · Todos los derechos reservados</p>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

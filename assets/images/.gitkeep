@@ -1,0 +1,6 @@
+# Fotos del catálogo (webp, jpg o png)
+# Nombre del archivo = slug en index.html, ej:
+#   postobon-250.webp
+#   coca-400.webp
+#   hit-500.webp
+# Si no hay archivo, se muestra el icono de marca en la tarjeta.

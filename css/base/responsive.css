@@ -1,0 +1,5 @@
+/* Responsive */
+@media (max-width: 480px) {
+  .trust-sep { display: none; }
+  .trust-bar { gap: 0.8rem; }
+}

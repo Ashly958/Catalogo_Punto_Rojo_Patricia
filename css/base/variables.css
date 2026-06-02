@@ -1,0 +1,13 @@
+/* ─── Variables ─── */
+:root {
+  --rojo:       #C8102E;
+  --rojo-dark:  #9B0A1F;
+  --rojo-glow:  #FF2244;
+  --crema:      #FFF5EC;
+  --blanco:     #FFFFFF;
+  --gris:       #2A2A2A;
+  --gris-medio: #555555;
+  --gris-claro: #F0EAE4;
+  --oro:        #D4A017;
+  --burbuja:    rgba(255,255,255,0.06);
+}

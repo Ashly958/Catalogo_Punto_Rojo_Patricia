@@ -1,0 +1,11 @@
+/* Punto Rojo Patricia ? Hoja de estilos principal */
+
+@import url('base/variables.css');
+@import url('base/reset.css');
+@import url('components/hero.css');
+@import url('components/trust-bar.css');
+@import url('components/catalog.css');
+@import url('components/search.css');
+@import url('components/footer.css');
+@import url('components/modal.css');
+@import url('base/responsive.css');
